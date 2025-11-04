@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+*.log
+
+# Production
+build/
+dist/
+.next/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.sqlite
+*.db
+postgres-data/
+
+# Docker
+docker/postgres-data/
+docker/keycloak-data/
+docker/keycloak-postgres-data/
+
+#redundant files
+file_paths_and_data.txt
+hey.py
